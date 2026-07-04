@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hexan AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+
+    <div class="app-window">
+        <!-- Advanced Settings Left Sidebar Component -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <span class="brand">hexan.ai</span>
+                <button class="new-chat-btn" onclick="clearChat()" title="Start New Chat Session">+</button>
+            </div>
+
+            <div class="settings-scroll-area">
+                <!-- Section 1: Model Configurations -->
+                <div class="settings-group">
+                    <label class="group-title">Model Architecture</label>
+                    <div class="control-item">
+                        <select id="modelSelect" class="settings-input">
+                            <option value="gpt-4o">GPT-4o (Omni-intelligence)</option>
+                            <option value="gpt-4-turbo">GPT-4 Turbo (Legacy)</option>
+                            <option value="claude-3-5">Claude 3.5 Sonnet</option>
+                            <option value="llama-3">Llama 3 (Local Node)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Section 2: Core LLM Hyperparameters -->
+                <div class="settings-group">
+                    <label class="group-title">Hyperparameters</label>
+                    
+                    <div class="control-item">
+                        <div class="label-row">
+                            <span class="control-label">Creativity (Temp)</span>
+                            <span id="tempValue" class="value-badge">0.7</span>
+                        </div>
+                        <input type="range" id="tempRange" min="0" max="1" step="0.1" value="0.7" class="slider-bar">
+                    </div>
+
+                    <div class="control-item">
+                        <div class="label-row">
+                            <span class="control-label">Max Length (Tokens)</span>
+                            <span id="tokenValue" class="value-badge">2048</span>
+                        </div>
+                        <input type="range" id="tokenRange" min="256" max="4096" step="256" value="2048" class="slider-bar">
+                    </div>
+                </div>
+
+                <!-- Section 3: Context & System Instructions -->
+                <div class="settings-group">
+                    <label class="group-title">System Context Override</label>
+                    <div class="control-item">
+                        <textarea id="systemInstruction" class="settings-textarea" placeholder="Instruct the AI how to behave..."></textarea>
+                    </div>
+                </div>
+
+                <!-- Section 4: Interface & Personalization Settings -->
+                <div class="settings-group">
+                    <label class="group-title">Preferences</label>
+                    
+                    <div class="control-item row-flex">
+                        <span class="control-label">Light UI Interface</span>
+                        <label class="switch-toggle">
+                            <input type="checkbox" id="themeToggle">
+                            <span class="switch-slider"></span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Section 5: Data Management Utilities -->
+                <div class="settings-group">
+                    <label class="group-title">System Actions</label>
+                    <button class="danger-zone-btn" onclick="clearChat()">Flush Session Memory</button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Workspace Frame -->
+        <main class="chat-viewport">
+            <header class="chat-header">
+                <div class="active-config-tag">Active Matrix: <span id="activeModelLabel">GPT-4o (Omni-intelligence)</span></div>
+            </header>
+
+            <!-- Message Stream Grid Container -->
+            <div class="stream-container" id="chatEngineContainer">
+                <div class="speech-block ai">
+                    <div class="avatar">H</div>
+                    <div class="bubble">
+                        <div class="markdown-body">
+                            <p>Hello! I am Hexan AI. A hidden search lookup database tracking 2,000+ custom indexed concepts has initialized cleanly in your browser parameters.</p>
+                            <p>Try asking me direct questions naturally (e.g., <em>"what is encapsulation?"</em>) or try out the programmatically integrated Google Gemini Pro selector in the model list!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Absolute Pinned Capsule Input Footer Area Component -->
+            <footer class="input-footer">
+                <div class="input-container">
+                    <textarea id="userInputField" placeholder="Message Hexan AI..." rows="1"></textarea>
+                    <button class="send-trigger" id="sendBtnSubmit" onclick="processUserSubmit()">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M22 2L11 13M22 2l-7 20-4-9-9-4Z"/>
+                        </svg>
+                    </button>
+                </div>
+            </footer>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

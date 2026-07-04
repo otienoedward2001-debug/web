@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Modern portfolio website for showcasing projects and connecting with GitHub." />
+    <title>Modern Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#hero">Astra<span>Dev</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav">
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="hero" class="hero section">
+        <div class="hero-content reveal">
+          <p class="eyebrow">Creative Developer • UI Engineer • Problem Solver</p>
+          <h1>Crafting elegant web experiences with modern code.</h1>
+          <p class="hero-copy">
+            I build immersive, high-performing digital products with a sharp eye for design,
+            motion, and user experience.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="projects.html">Explore My Work</a>
+            <a class="btn btn-secondary" href="https://github.com/" target="_blank" rel="noreferrer">Open GitHub</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>10+</strong>
+              <span>Projects shipped</span>
+            </div>
+            <div>
+              <strong>4+</strong>
+              <span>Years building</span>
+            </div>
+            <div>
+              <strong>100%</strong>
+              <span>Passion-driven</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="hero-card-inner profile-card">
+            <img class="profile-avatar" src="assets/profile.jpg" alt="Profile photo" />
+            <p class="card-label">Available for creative work</p>
+            <h3>Frontend developer with a love for polished UI and interactive storytelling.</h3>
+            <p class="card-note">
+              I create clean, modern experiences that feel premium and perform smoothly across devices.
+            </p>
+            <div class="profile-links">
+              <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+              <a href="contact.html">Hire Me</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2>Designing thoughtful interfaces with clean, scalable code.</h2>
+        </div>
+        <div class="about-grid">
+          <article class="glass-card reveal">
+            <h3>Who I am</h3>
+            <p>
+              I am a developer who loves turning ideas into smooth, modern web experiences.
+              My work blends strong frontend craftsmanship with practical engineering and a
+              focus on accessibility.
+            </p>
+          </article>
+          <article class="glass-card reveal">
+            <h3>What I value</h3>
+            <p>
+              Clarity, performance, responsive design, and attention to detail. Every project is
+              crafted to look refined and feel intuitive.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work that reflects my range.</h2>
+        </div>
+        <div id="projects-grid" class="projects-grid"></div>
+      </section>
+
+      <section class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools and technologies I enjoy using.</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-pill reveal">Java</div>
+          <div class="skill-pill reveal">HTML5</div>
+          <div class="skill-pill reveal">CSS3</div>
+          <div class="skill-pill reveal">JavaScript</div>
+          <div class="skill-pill reveal">Responsive Design</div>
+          <div class="skill-pill reveal">UI Animation</div>
+        </div>
+      </section>
+
+      <section class="section contact-section">
+        <div class="glass-card reveal contact-card">
+          <p class="eyebrow">Let’s connect</p>
+          <h2>Ready to build something memorable?</h2>
+          <p>
+            If you want to collaborate, discuss a project, or simply say hello, reach out and
+            let’s connect.
+          </p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="contact.html">Contact Me</a>
+            <a class="btn btn-secondary" href="https://github.com/" target="_blank" rel="noreferrer">Visit GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> AstraDev. Built with Java, HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

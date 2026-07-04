@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    width: auto;
+}
+body{
+    align-content: center;
+    text-align: center;
+    color: aqua;
+    background-color: black;
+}
+.h2{
+    text-align: center;
+    color: blueviolet;
+    text-decoration: wavy;
+}

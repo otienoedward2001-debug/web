@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Projects | Modern Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <header class="site-header">
+      <a class="brand" href="index.html">Astra<span>Dev</span></a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav">
+        <a href="about.html">About</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="section-heading reveal">
+          <p class="eyebrow">My Projects</p>
+          <h2>Your uploaded project folders appear here.</h2>
+        </div>
+
+        <div class="glass-card reveal project-folder-tip">
+          <p>Only project folders are shown here. Each folder is listed as a standalone item, just like it would appear in a file explorer.</p>
+          <div class="project-actions">
+            <a class="btn btn-secondary" href="projects.html">Back to Upload</a>
+            <button id="addProjectBtn" class="btn btn-primary" type="button">Add Folder</button>
+          </div>
+          <input id="folderInput" type="file" webkitdirectory multiple hidden />
+          <p id="projectStatus" class="form-status"></p>
+        </div>
+
+        <div class="projects-layout">
+          <div id="projects-grid" class="projects-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> AstraDev. Built with Java, HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
